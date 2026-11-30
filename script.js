@@ -6,7 +6,7 @@
 // УКАЖИ СВОЙ TELEGRAM USERNAME
 // Без символа @
 
-const TELEGRAM_USERNAME = "your_username";
+const TELEGRAM_USERNAME = "alaskacom";
 
 
 // ==================================
